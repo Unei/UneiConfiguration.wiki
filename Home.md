@@ -10,4 +10,5 @@ It aims at making it easier for developers to use other formats than YAML, sinc
 UneiConfiguration also makes it incredibly simple to retrieve information from files such as .dat informations in Minecraft worlds, and even modify them.
 
 ### Useful links
-Javadoc: [http://unei.gitlab.io/docs/UneiConfiguration/](http://unei.gitlab.io/docs/UneiConfiguration/)
+- Javadoc: [http://unei.gitlab.io/docs/UneiConfiguration/](http://unei.gitlab.io/docs/UneiConfiguration/)
+- BukkitDev page: [https://dev.bukkit.org/projects/uneiconfiguration](https://dev.bukkit.org/projects/uneiconfiguration)
